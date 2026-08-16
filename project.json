@@ -1,0 +1,14 @@
+{
+  "name": "laravel-local-vendor-hub",
+  "title": "Laravel Local Vendor Hub",
+  "niche": "directory and quote requests for neighborhood vendors",
+  "target_user": "local businesses",
+  "primary_skill": "Laravel business workflow",
+  "secondary_skills": "PHP, forms, relational data",
+  "stack": "PHP, Laravel, SQLite",
+  "kind": "backend",
+  "workflow": "Search vendors by service and submit a quote request.",
+  "expected_output": "Vendor results and request confirmation.",
+  "logic": "vendor",
+  "language": ""
+}
